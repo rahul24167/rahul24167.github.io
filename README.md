@@ -75,6 +75,10 @@ Developed reusable frontend components and admin-portal features for a senior-ci
 
 - Built an e-commerce platform for selling posters.
 
+**Plency** — *Next.js, React, TypeScript, Tailwind CSS, Motion* · [Live site](https://plency.vercel.app/) · [GitHub](https://github.com/rahul24167/plency)
+
+- Built the frontend website for a full-service creative and digital design studio.
+
 **Job Board** — *Next.js, Node.js, TypeScript* · [GitHub](https://github.com/rahul24167/job-board)
 
 - Built job posting and application workflows, including employer-to-applicant messaging and notifications.
