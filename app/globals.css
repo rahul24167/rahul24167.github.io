@@ -1206,6 +1206,51 @@ ul {
   font-weight: var(--fw-300);
 }
 
+.project-card-text {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  height: 100%;
+  min-height: 132px;
+  padding: 20px;
+  border-radius: 16px;
+  background: var(--border-gradient-onyx);
+  box-shadow: var(--shadow-2);
+  z-index: 1;
+}
+
+.project-card-text::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  background: var(--bg-gradient-jet);
+  z-index: -1;
+}
+
+.project-card-text .project-title,
+.project-card-text .project-category {
+  margin-left: 0;
+}
+
+.project-card-text .project-category {
+  margin-top: 6px;
+}
+
+.project-card-text > a:hover .project-title {
+  color: var(--orange-yellow-crayola);
+}
+
+.project-card-github {
+  width: fit-content;
+  margin-right: 0;
+  font-size: 0.85rem;
+  line-height: 1.4rem;
+  padding: 0.4rem 0.85rem;
+}
+
 /*-----------------------------------*\
   #BLOG
 \*-----------------------------------*/

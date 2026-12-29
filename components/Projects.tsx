@@ -88,48 +88,73 @@ export default function Projects({ active }: ProjectsProps) {
           {projects.map((project) => {
             const visible =
               filter === "all" || filter === project.categoryKey;
+            const hasImg = Boolean(project.img);
             return (
               <li
                 key={project.title}
-                className={`project-item${visible ? " active" : ""}`}
+                className={`project-item${hasImg ? "" : " project-item--no-img"}${visible ? " active" : ""}`}
                 data-filter-item
                 data-category={project.categoryKey}
               >
-                <div className="content-card info-box">
-                  <button
-                    className="skill-button"
-                    data-code-btn
-                    data-link={project.github}
-                    onClick={() => openLink(project.github)}
-                  >
-                    <GithubIcon />
-                    Github
-                  </button>
-                </div>
-                <a href={project.href} target="_blank">
-                  <figure className="project-img">
-                    <div
-                      className="project-item-icon-box"
-                      data-project-btn
-                      data-link={project.live}
-                      onClick={(e) => {
-                        e.preventDefault();
-                        openLink(project.live);
-                      }}
-                    >
-                      <ion-icon name="eye-outline"></ion-icon>
+                {hasImg ? (
+                  <>
+                    <div className="content-card info-box">
+                      <button
+                        className="skill-button"
+                        data-code-btn
+                        data-link={project.github}
+                        onClick={() => openLink(project.github)}
+                      >
+                        <GithubIcon />
+                        Github
+                      </button>
                     </div>
-                    <img
-                      src={project.img}
-                      alt={project.alt}
-                      loading="lazy"
-                    />
-                  </figure>
+                    <a href={project.href} target="_blank" rel="noopener noreferrer">
+                      <figure className="project-img">
+                        <div
+                          className="project-item-icon-box"
+                          data-project-btn
+                          data-link={project.live}
+                          onClick={(e) => {
+                            e.preventDefault();
+                            openLink(project.live);
+                          }}
+                        >
+                          <ion-icon name="eye-outline"></ion-icon>
+                        </div>
+                        <img
+                          src={project.img}
+                          alt={project.alt ?? project.title}
+                          loading="lazy"
+                        />
+                      </figure>
 
-                  <h3 className="project-title">{project.title}</h3>
+                      <h3 className="project-title">{project.title}</h3>
 
-                  <p className="project-category">{project.category}</p>
-                </a>
+                      <p className="project-category">{project.category}</p>
+                    </a>
+                  </>
+                ) : (
+                  <div className="project-card-text">
+                    <a
+                      href={project.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <h3 className="project-title">{project.title}</h3>
+                      <p className="project-category">{project.category}</p>
+                    </a>
+                    <button
+                      className="skill-button project-card-github"
+                      data-code-btn
+                      data-link={project.github}
+                      onClick={() => openLink(project.github)}
+                    >
+                      <GithubIcon />
+                      Github
+                    </button>
+                  </div>
+                )}
               </li>
             );
           })}
