@@ -12,14 +12,18 @@ Bachelor of Technology
 
 ## Experience
 
-### Junior Software Engineer | ENTNT — *Nov 2025 – Present*
+### Junior Software Engineer | [ENTNT](https://www.entnt.in/) — *Nov 2025 – Present*
 
 *C#, ASP.NET Core, EF Core, SQL Server, React, Angular, Linux*
 
-**Client: Kiwi Ortho — Patient Management Platform**
+**Client: Kiwi Ortho — Patient Management Platform** · [Live site](https://kiwiortho.com/) · [Demo / Media](https://drive.google.com/file/d/1K_OOyxtGeF7aAzVkgzh_JUq49S4fKLaz/view?usp=drive_link)
 
 - Worked on backend development for an orthodontic patient management platform, integrating Dental Monitoring and Open Dental through REST APIs and webhooks to connect external systems with patient and treatment workflows.
 - Implemented a QR-code-based patient photo capture workflow. Staff generate a patient-specific QR code, patients open a mobile web page to capture and upload clinical photographs, and doctors access the images from the desktop application as part of the patient's records.
+
+**Company Website — ENTNT Landing Page** · [Live site](https://www.entnt.in/)
+
+- Built the ENTNT landing page showcasing remote teams, software, AI & automation, and maritime offerings.
 
 **Internal Product — Employee Management System**
 
@@ -47,6 +51,10 @@ Built and maintained responsive web applications and delivered user-facing featu
 Developed reusable frontend components and admin-portal features for a senior-citizen services platform using Next.js and React.
 
 ## Projects
+
+**Poker Stream (100xSchool)** — *TypeScript, Express, Vite, Vitest, Docker* · [Live site](https://poker-stream.onrender.com/) · [GitHub](https://github.com/rahul24167/poker-stream)
+
+- Built a multi-camera poker hole-card detection and OBS broadcast overlay web app for Harkirat Singh (100xSchool), featuring a pure-TypeScript CV corner-index detection pipeline, OAuth 2.0 auth, tiered rate limiting, and client-side BYOK AI vision (OpenAI, Anthropic, Gemini, compatible endpoints, or local Ollama).
 
 **Perpetual Futures Exchange** — *TypeScript, Node.js, Redis Streams, WebSockets, PostgreSQL, Prisma* · [GitHub](https://github.com/rahul24167/perpetual-futures)
 

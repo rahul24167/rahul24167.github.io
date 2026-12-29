@@ -907,6 +907,17 @@ main {
   line-height: 1.6;
 }
 
+.timeline-link {
+  display: inline;
+  color: var(--orange-yellow-crayola);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.timeline-link:hover {
+  opacity: 0.85;
+}
+
 /**
  * skills 
  */

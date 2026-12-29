@@ -150,7 +150,7 @@ export default function Sidebar({ open, onToggle }: SidebarProps) {
           </li>
         </ul>
       </div>
-      <span className="updated-date">Updated on 15 November 2026</span>
+      <span className="updated-date">Updated on 29 December 2026</span>
     </aside>
   );
 }

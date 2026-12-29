@@ -45,7 +45,17 @@ export default function Experience({ active }: ExperienceProps) {
         <ol className="timeline-list">
           <li className="timeline-item">
             <h4 className="h4 timeline-item-title">
-              Junior Software Engineer - <i>ENTNT</i>
+              Junior Software Engineer -{" "}
+              <i>
+                <a
+                  href="https://www.entnt.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="timeline-link"
+                >
+                  ENTNT
+                </a>
+              </i>
             </h4>
 
             <span>Nov. 2025 — Present</span>
@@ -58,7 +68,26 @@ export default function Experience({ active }: ExperienceProps) {
               <br />
               <strong>
                 Client: Kiwi Ortho — Patient Management Platform
-              </strong>
+              </strong>{" "}
+              (
+              <a
+                href="https://kiwiortho.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="timeline-link"
+              >
+                Live Site
+              </a>
+              {" · "}
+              <a
+                href="https://drive.google.com/file/d/1K_OOyxtGeF7aAzVkgzh_JUq49S4fKLaz/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="timeline-link"
+              >
+                Demo / Media
+              </a>
+              )
               <br />
               • Backend development for an orthodontic patient management
               platform, integrating Dental Monitoring and Open Dental through
@@ -68,6 +97,24 @@ export default function Experience({ active }: ExperienceProps) {
               generate a patient-specific QR code, patients capture and upload
               clinical photographs from a mobile web page, and doctors access
               the images from the desktop application.
+              <br />
+              <br />
+              <strong>
+                Company Website — ENTNT Landing Page
+              </strong>{" "}
+              (
+              <a
+                href="https://www.entnt.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="timeline-link"
+              >
+                Live Site
+              </a>
+              )
+              <br />
+              • Built the ENTNT landing page showcasing remote teams, software,
+              AI &amp; automation, and maritime offerings.
               <br />
               <br />
               <strong>

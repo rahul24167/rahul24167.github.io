@@ -13,6 +13,36 @@ export interface Project {
 // screenshots into public/ and update the `img` fields to replace them.
 export const projects: Project[] = [
   {
+    title: "Poker Stream (100xSchool)",
+    category: "Full Stack",
+    categoryKey: "full stack",
+    img: "/pricingComp.png",
+    alt: "Poker Stream — built for Harkirat Singh (100xSchool)",
+    href: "https://poker-stream.onrender.com/",
+    live: "https://poker-stream.onrender.com/",
+    github: "https://github.com/rahul24167/poker-stream",
+  },
+  {
+    title: "Kiwi Ortho",
+    category: "Backend",
+    categoryKey: "backend",
+    img: "/bal.png",
+    alt: "Kiwi Ortho — Ortho-Ops Patient Management Platform",
+    href: "https://kiwiortho.com/",
+    live: "https://kiwiortho.com/",
+    github: "https://github.com/rahul24167",
+  },
+  {
+    title: "ENTNT Landing Page",
+    category: "Frontend",
+    categoryKey: "frontend",
+    img: "/plency.png",
+    alt: "ENTNT Landing Page",
+    href: "https://www.entnt.in/",
+    live: "https://www.entnt.in/",
+    github: "https://github.com/rahul24167",
+  },
+  {
     title: "Perpetual Futures Exchange",
     category: "Backend",
     categoryKey: "backend",
