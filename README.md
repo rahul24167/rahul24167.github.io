@@ -16,7 +16,7 @@ Bachelor of Technology
 
 *C#, ASP.NET Core, EF Core, SQL Server, React, Angular, Linux*
 
-**Client: Kiwi Ortho — Patient Management Platform** · [Live site](https://kiwiortho.com/) · [Demo / Media](https://drive.google.com/file/d/1K_OOyxtGeF7aAzVkgzh_JUq49S4fKLaz/view?usp=drive_link)
+**Client: Kiwi Ortho — Patient Management Platform** · [Live site](https://kiwiortho.com/) · [Demo Video](https://drive.google.com/file/d/1K_OOyxtGeF7aAzVkgzh_JUq49S4fKLaz/view?usp=drive_link)
 
 - Worked on backend development for an orthodontic patient management platform, integrating Dental Monitoring and Open Dental through REST APIs and webhooks to connect external systems with patient and treatment workflows.
 - Implemented a QR-code-based patient photo capture workflow. Staff generate a patient-specific QR code, patients open a mobile web page to capture and upload clinical photographs, and doctors access the images from the desktop application as part of the patient's records.

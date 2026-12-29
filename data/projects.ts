@@ -7,6 +7,7 @@ export interface Project {
   href: string;
   live: string;
   github: string;
+  demoVideo?: string;
 }
 
 export const projects: Project[] = [
@@ -29,6 +30,8 @@ export const projects: Project[] = [
     href: "https://kiwiortho.com/",
     live: "https://kiwiortho.com/",
     github: "https://github.com/rahul24167",
+    demoVideo:
+      "https://drive.google.com/file/d/1K_OOyxtGeF7aAzVkgzh_JUq49S4fKLaz/view?usp=drive_link",
   },
   {
     title: "ENTNT Landing Page",

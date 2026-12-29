@@ -85,7 +85,7 @@ export default function Experience({ active }: ExperienceProps) {
                 rel="noopener noreferrer"
                 className="timeline-link"
               >
-                Demo / Media
+                Demo Video
               </a>
               )
               <br />

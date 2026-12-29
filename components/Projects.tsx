@@ -99,15 +99,27 @@ export default function Projects({ active }: ProjectsProps) {
                 {hasImg ? (
                   <>
                     <div className="content-card info-box">
-                      <button
-                        className="skill-button"
-                        data-code-btn
-                        data-link={project.github}
-                        onClick={() => openLink(project.github)}
-                      >
-                        <GithubIcon />
-                        Github
-                      </button>
+                      {project.demoVideo ? (
+                        <button
+                          className="skill-button"
+                          data-code-btn
+                          data-link={project.demoVideo}
+                          onClick={() => openLink(project.demoVideo!)}
+                        >
+                          <ion-icon name="play-circle-outline"></ion-icon>
+                          Demo Video
+                        </button>
+                      ) : (
+                        <button
+                          className="skill-button"
+                          data-code-btn
+                          data-link={project.github}
+                          onClick={() => openLink(project.github)}
+                        >
+                          <GithubIcon />
+                          Github
+                        </button>
+                      )}
                     </div>
                     <a href={project.href} target="_blank" rel="noopener noreferrer">
                       <figure className="project-img">
