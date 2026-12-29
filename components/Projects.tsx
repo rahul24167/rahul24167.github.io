@@ -98,30 +98,11 @@ export default function Projects({ active }: ProjectsProps) {
               >
                 {hasImg ? (
                   <>
-                    <div className="content-card info-box">
-                      {project.demoVideo ? (
-                        <button
-                          className="skill-button"
-                          data-code-btn
-                          data-link={project.demoVideo}
-                          onClick={() => openLink(project.demoVideo!)}
-                        >
-                          <ion-icon name="play-circle-outline"></ion-icon>
-                          Demo Video
-                        </button>
-                      ) : (
-                        <button
-                          className="skill-button"
-                          data-code-btn
-                          data-link={project.github}
-                          onClick={() => openLink(project.github)}
-                        >
-                          <GithubIcon />
-                          Github
-                        </button>
-                      )}
-                    </div>
-                    <a href={project.href} target="_blank" rel="noopener noreferrer">
+                    <a
+                      href={project.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       <figure className="project-img">
                         <div
                           className="project-item-icon-box"
@@ -145,6 +126,29 @@ export default function Projects({ active }: ProjectsProps) {
 
                       <p className="project-category">{project.category}</p>
                     </a>
+                    <div className="project-actions">
+                      {project.demoVideo ? (
+                        <button
+                          className="skill-button project-card-github"
+                          data-code-btn
+                          data-link={project.demoVideo}
+                          onClick={() => openLink(project.demoVideo!)}
+                        >
+                          <ion-icon name="play-circle-outline"></ion-icon>
+                          <span>Demo Video</span>
+                        </button>
+                      ) : (
+                        <button
+                          className="skill-button project-card-github"
+                          data-code-btn
+                          data-link={project.github}
+                          onClick={() => openLink(project.github)}
+                        >
+                          <GithubIcon />
+                          <span>Github</span>
+                        </button>
+                      )}
+                    </div>
                   </>
                 ) : (
                   <div className="project-card-text">
@@ -163,7 +167,7 @@ export default function Projects({ active }: ProjectsProps) {
                       onClick={() => openLink(project.github)}
                     >
                       <GithubIcon />
-                      Github
+                      <span>Github</span>
                     </button>
                   </div>
                 )}

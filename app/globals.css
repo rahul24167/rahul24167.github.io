@@ -1081,29 +1081,21 @@ ul {
 .project-item {
   display: none;
   position: relative;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 
 .project-item.active {
-  display: block;
+  display: flex;
+  flex-direction: column;
   animation: scaleUp 0.25s ease forwards;
 }
 
-.info-box {
+.project-actions {
+  margin-top: auto;
+  padding-top: 10px;
+  margin-left: 10px;
   display: flex;
-  flex-direction: column;
-  gap: 10px;
-  position: absolute;
-  top: 84%;
-  width: 100%;
-  color: aliceblue;
-  opacity: 0;
-  z-index: 10;
-  transition: var(--transition-1);
-}
-
-.project-item:hover > .info-box {
-  opacity: 1;
+  align-items: center;
 }
 
 @keyframes scaleUp {
@@ -1122,7 +1114,8 @@ ul {
 .project-img {
   position: relative;
   width: 100%;
-  height: 200px;
+  aspect-ratio: 16 / 10;
+  height: auto;
   border-radius: 16px;
   overflow: hidden;
   margin-bottom: 15px;
@@ -1248,9 +1241,25 @@ ul {
 .project-card-github {
   width: fit-content;
   margin-right: 0;
-  font-size: 0.85rem;
-  line-height: 1.4rem;
-  padding: 0.4rem 0.85rem;
+  font-size: 0.82rem;
+  line-height: 1.2rem;
+  padding: 0.42rem 0.85rem;
+  gap: 0.45rem;
+  white-space: nowrap;
+}
+
+.project-card-github svg,
+.project-card-github ion-icon {
+  display: block;
+  flex-shrink: 0;
+  width: 1.05rem;
+  height: 1.05rem;
+  font-size: 1.05rem;
+  margin-right: 0;
+}
+
+.project-card-github span {
+  display: inline;
 }
 
 /*-----------------------------------*\
